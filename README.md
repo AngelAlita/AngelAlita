@@ -1,4 +1,4 @@
-![Chongxin Li · AngelAlita — a Chiikawa reading picnic](assets/chiikawa-banner.png)
+![Chiikawa and friends reading at a picnic in a sunny meadow](assets/chiikawa-banner.png)
 
 <p align="center">
   I work on <strong>AI agents</strong>, <strong>AI safety</strong>, and <strong>model&nbsp;compression</strong>.
