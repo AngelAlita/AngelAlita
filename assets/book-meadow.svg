@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="45" viewBox="0 0 42 45">
+<g transform="rotate(-6 21 22)">
+<path d="M9 6H37V39H9Q5 39 5 35V10Q5 6 9 6Z" fill="#7d915c" stroke="#53653e" stroke-width="1.5"/>
+<path d="M10 31H35.5V37H9Q4 34 10 31Z" fill="#fff8e3" stroke="#53653e" stroke-width="1.15"/>
+<path d="M11 34H34" stroke="#d4b393" stroke-linecap="round"/>
+<path d="M26 33H31V42L28.5 40L26 42Z" fill="#7d915c" stroke="#53653e" stroke-width=".75"/>
+<path d="M5 34V7Q5 3 10 3H35Q37 3 37 5V30Q37 31 35 31H10Q6 31 5 34Z" fill="#a5b580" stroke="#53653e" stroke-linejoin="round" stroke-width="1.5"/>
+<path d="M10 4V30Q7 30 6 31V7Q6 4 10 4Z" fill="#7d915c"/>
+<path d="M11 4V30" stroke="#53653e" stroke-opacity=".55"/>
+<path d="M7 9H9M7 25H9M15 6H32" stroke="#fffae4" stroke-width="1.25" stroke-linecap="round" opacity=".7"/>
+<g transform="translate(23.5 17) scale(1.12)" fill="#fff9e5"><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(0)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(60)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(120)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(180)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(240)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(300)"/><circle r="2.15" fill="#eda745"/></g></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="40" viewBox="0 0 218 40">
+<style>text{fill:#533820}@media(prefers-color-scheme:dark){text{fill:#f8e9ce}}</style>
+<path d="M7 32Q13 24 22 12M13 25Q13 20 11 17M17 20L24 19" fill="none" stroke="#85915c" stroke-width="1.8" stroke-linecap="round"/>
+<path fill="#90a06a" d="M13 22Q4 20 6 11Q14 13 13 22M15 23Q21 17 28 22Q21 29 15 23M8 30Q2 29 1 22Q8 22 8 30"/>
+<path fill="#b2b975" d="M16 18Q11 12 15 6Q21 12 16 18M10 29Q16 25 22 30Q16 34 10 29"/><g transform="translate(25 11) scale(1.35)" fill="#f7b4a4"><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(0)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(60)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(120)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(180)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(240)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(300)"/><circle r="2.15" fill="#b86840"/></g><g transform="translate(33 24) scale(0.68)" fill="#f5ce75"><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(0)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(60)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(120)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(180)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(240)"/><ellipse cy="-3" rx="2.15" ry="3.15" transform="rotate(300)"/><circle r="2.15" fill="#ae693a"/></g>
+<text x="45" y="29" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="bold">Experience</text>
+</svg>
